@@ -1,0 +1,317 @@
+[
+  {
+    "asset": "01_DOOR_SYSTEM/png/door-full.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/door-frame-main.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/door-left-panel.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/door-right-panel.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/column-left.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/column-right.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/profile-curves.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/handle-bronze-main.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/handle-side.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/handle-outline-set.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/divider-moulding.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/star-outline.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/star-double.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/star-grid.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/arch-variant-01.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/arch-variant-02.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/arch-variant-03.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/arch-variant-04.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "01_DOOR_SYSTEM/png/arch-variant-05.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/construction-grid.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/golden-ratio-mark.png",
+    "source": "architectural sheet",
+    "usage": "door system / UI"
+  },
+  {
+    "asset": "02_PATTERNS/png/moroccan-line-pattern-transparent.png",
+    "source": "pattern image",
+    "usage": "subtle background overlay"
+  },
+  {
+    "asset": "02_PATTERNS/png/zellige-panel-organic.png",
+    "source": "additional architectural sheet",
+    "usage": "patterns / dividers"
+  },
+  {
+    "asset": "02_PATTERNS/png/zellige-panel-octagon.png",
+    "source": "additional architectural sheet",
+    "usage": "patterns / dividers"
+  },
+  {
+    "asset": "02_PATTERNS/png/zellige-panel-linear.png",
+    "source": "additional architectural sheet",
+    "usage": "patterns / dividers"
+  },
+  {
+    "asset": "02_PATTERNS/png/zellige-panel-scallop.png",
+    "source": "additional architectural sheet",
+    "usage": "patterns / dividers"
+  },
+  {
+    "asset": "02_PATTERNS/png/zellige-panel-geo.png",
+    "source": "additional architectural sheet",
+    "usage": "patterns / dividers"
+  },
+  {
+    "asset": "04_UI_SYMBOLS/png/divider-line-set.png",
+    "source": "additional architectural sheet",
+    "usage": "patterns / dividers"
+  },
+  {
+    "asset": "03_TEXTURES/webp/travertine-stone.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/dark-plaster.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/concrete-surface.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/brushed-bronze.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/glass-noise-overlay.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/premium-grain-overlay.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/dust-particles-overlay.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/light-leak-overlay.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/soft-shadow-overlay.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/light-rays-overlay.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/background-gradient.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/noise-gradient.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/floor-reflection.webp",
+    "source": "texture sheet",
+    "usage": "texture/overlay reference or base"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-travertine-large.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-dark-plaster-large.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-limestone.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-smoked-glass.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-bronze-plate.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-zellige-tile.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-paper.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-linen.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-black-metal.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "03_TEXTURES/webp/material-walnut.webp",
+    "source": "material board",
+    "usage": "material reference / texture"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-01.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_55.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-02.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_50.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-03.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_46.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-04.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_41.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-05.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_38.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-06.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_24.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-07.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_19.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-08.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_14.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-09.webp",
+    "source": "ChatGPT Image 8 juil. 2026, 06_22_09.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-10.webp",
+    "source": "a_dark_cinematic_website_landing_page_screenshot.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-11.webp",
+    "source": "a_minimal_elegant_architectural_scene_a_symmetri.png",
+    "usage": "visual direction reference"
+  },
+  {
+    "asset": "05_REFERENCES/webp/reference-12.webp",
+    "source": "a_photorealistic_minimalist_architectural_interio.png",
+    "usage": "visual direction reference"
+  }
+]
